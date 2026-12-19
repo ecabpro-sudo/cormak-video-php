@@ -2,6 +2,8 @@
 
 Test a product idea with a short film before paying for a full shoot. The official Cormak PHP AI Video API client lets a storefront or queue worker turn a product brief into an MP4. Try the same idea in the [video generator](https://app.cormak.app/video) with a prompt, a model and a first frame.
 
+[Decide when to resume polling after a PHP worker restart](https://cormak-group.gitlab.io/recovery/) in the Cormak API field guide.
+
 ## Text to Video in a PHP worker
 
 Install with `composer require cormak/video` on PHP 8.2+ with cURL.
