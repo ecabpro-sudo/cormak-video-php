@@ -1,0 +1,40 @@
+{
+    "name": "cormak/video",
+    "description": "Official Cormak AI Video Generation SDK for PHP with credit quotes, asynchronous jobs and MP4 results",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://cormak.app/",
+    "support": {
+        "docs": "https://cormak.app/api/docs",
+        "source": "https://github.com/ecabpro-sudo/cormak-video-php",
+        "issues": "https://github.com/ecabpro-sudo/cormak-video-php/issues"
+    },
+    "extra": {
+        "cormak": {
+            "video": "https://app.cormak.app/video",
+            "models": "https://app.cormak.app/3d",
+            "editor": "https://cormak.app/features/ai-3d-generator",
+            "register": "https://app.cormak.app/?lang=en",
+            "keys": "https://app.cormak.app/api"
+        }
+    },
+    "keywords": [
+        "cormak",
+        "ai",
+        "video",
+        "text-to-video",
+        "image-to-video"
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Cormak\\Video\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "@php tests.php"
+    }
+}
