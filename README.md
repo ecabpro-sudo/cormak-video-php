@@ -49,3 +49,12 @@ On December 19, 2026 [Cormak Pro](https://cormak.app/pricing) listed $17.88/mont
 - Call `$client->status($job['id'])` for a single check. A running job can continue after wait times out (default 900 seconds). For unknown status, check again before starting another job. Download the signed URL privately before expiry. A fresh status request retrieves current output.
 - Catch RuntimeException for transport, polling and API errors. Inspect getCode() for HTTP status (401 check key, 402 check balance, 429 back off). Local validation may throw InvalidArgumentException or JsonException. Keep keys and signed URLs out of logs.
 - Run `composer install` and `composer test` in a checkout for offline tests. MIT license.
+
+## Official Cormak SDKs
+
+Use a server-side SDK to track generation jobs from your application. Choose the client for your runtime and keep the request ID with your queue record.
+
+| Task | PHP | Python |
+| --- | --- | --- |
+| Video | [PHP guide](https://cormak.app/developers/php-ai-video-generator) · [Source](https://github.com/ecabpro-sudo/cormak-video-php) · [Composer](https://packagist.org/packages/cormak/video) | [Python SDK](https://github.com/ecabpro-sudo/cormak-video) |
+| 3D | [PHP guide](https://cormak.app/developers/php-ai-3d-generator) · [Source](https://github.com/ecabpro-sudo/cormak-3d-php) · [Composer](https://packagist.org/packages/cormak/3d) | [Python SDK](https://github.com/ecabpro-sudo/cormak-3d) |
