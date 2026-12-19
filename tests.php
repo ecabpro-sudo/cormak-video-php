@@ -1,6 +1,6 @@
 <?php
 use Cormak\Video\Client;
-require __DIR__.'/vendor/autoload.php';
+require is_file(__DIR__.'/vendor/autoload.php') ? __DIR__.'/vendor/autoload.php' : dirname(__DIR__, 2).'/autoload.php';
 
 function check(bool $ok): void {
     if (!$ok) throw new LogicException('Check failed');
